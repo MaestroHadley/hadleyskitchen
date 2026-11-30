@@ -19,12 +19,6 @@ export const bakeryEvents: readonly BakeryEvent[] = [
     preorderSchedule: { opensOn: "2026-11-20T09:00:00-08:00", pickupOn: "2026-11-25" },
   },
   {
-    title: "Bread Pre-Orders Only",
-    startsAt: "2026-12-05T10:00:00-08:00",
-    endsAt: "2026-12-05T12:00:00-08:00",
-    location: "527 N Garden Way, Eugene",
-  },
-  {
     title: "Hadley Holiday Market",
     description: "Multiple vendors and goodies! More details to come.",
     startsAt: "2026-12-12T10:00:00-08:00",
