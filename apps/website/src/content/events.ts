@@ -19,11 +19,11 @@ export const bakeryEvents: readonly BakeryEvent[] = [
     preorderSchedule: { opensOn: "2026-11-20T09:00:00-08:00", pickupOn: "2026-11-25" },
   },
   {
-    title: "Hadley Holiday Market",
-    description: "Multiple vendors and goodies! More details to come.",
+    title: "2nd Annual Hadley Holiday Market",
+    description: "Shop Hadley’s Kitchen, Be Loved Bread, The Sisters Moffenbier, Emerald City Crafter, and Miley’s Stocking Stuffers. We’ll have free baked treats while supplies last, a preview of our holiday cookie boxes, and in-person specials including the cranberry, jalapeño & white cheddar sourdough wreath and chocolate orange twisted buns. Bring new or gently used coats, sweaters, hats, gloves, or other warm clothing for our community clothing drive.",
     startsAt: "2026-12-12T10:00:00-08:00",
-    endsAt: "2026-12-12T16:00:00-08:00",
-    location: "527 N Garden Way, Eugene",
+    endsAt: "2026-12-12T15:00:00-08:00",
+    location: "527 N Garden Way, Eugene, OR 97401",
   },
   {
     title: "HK Pop-Up 9/26",
