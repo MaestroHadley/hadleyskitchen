@@ -15,6 +15,14 @@ export function SiteShell({ children }: SiteShellProps) {
   return (
     <div className="site-shell">
       <a className="skip-link" href="#main-content">Skip to content</a>
+      {pathname === "/" && (
+        <div className="merch-banner">
+          <p>
+            Our merch shop is open!{" "}
+            <a href={siteContent.site.merchUrl}>Shop Hadley&apos;s Kitchen merch</a>
+          </p>
+        </div>
+      )}
       <header className="site-header">
         <div className="site-header__inner">
           <Link className="site-brand" href="/">
@@ -47,6 +55,9 @@ export function SiteShell({ children }: SiteShellProps) {
                 </Link>
               );
             })}
+            <a className="site-nav__link site-nav__link--merch" href={siteContent.site.merchUrl}>
+              Merch
+            </a>
           </nav>
         </div>
       </header>

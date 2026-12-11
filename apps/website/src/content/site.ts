@@ -3,6 +3,7 @@ export const siteContent = {
     name: "Hadley's Kitchen",
     description:
       "A Eugene cottage bakery built around sourdough bread, generous bakes, food access, and community-rooted hospitality.",
+    merchUrl: "https://hadleyskitchen.printify.me/products",
     orderUrl: "https://app.simply-bread.co/hadleyskitchen/",
     email: "HadleysKitchen@protonmail.com",
     updatesUrl: "https://app.simply-bread.co/hadleyskitchen/signup",
