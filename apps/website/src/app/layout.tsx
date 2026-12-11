@@ -61,6 +61,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={bodyFont.variable} data-scroll-behavior="smooth">
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6392809359528068"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body>
         <SiteShell>{children}</SiteShell>
       </body>
