@@ -36,7 +36,7 @@ export function UpcomingEvents({ initialNow, preview = false }: {
       <div className="container events-panel">
         <div className="events-panel__content">
           <h2 id={preview ? "events-preview-heading" : "events-heading"} className="events-heading">
-            {preview ? (visibleEvents[0]?.preorderSchedule ? "Upcoming preorders" : "Come say hello") : "Upcoming Events"}
+            {preview ? ((visibleEvents[0]?.preorderSchedule || visibleEvents[0]?.preorderPickup) ? "Upcoming preorders" : "Come say hello") : "Upcoming Events"}
           </h2>
           {visibleEvents.length ? visibleEvents.map((event) => (
             <article className="event-details" key={`${event.startsAt}-${event.title}`}>
@@ -63,12 +63,12 @@ export function UpcomingEvents({ initialNow, preview = false }: {
                 </a>
               ) : null}
             </article>
-          )) : <p className="events-empty">Something special is coming in November. Stay tuned for dates!</p>}
+          )) : <p className="events-empty">No pickup dates or events are listed right now. Check online ordering for current availability, or sign up for updates about our next bake.</p>}
         </div>
         <div className="events-panel__actions">
           {preview ? (
-            <Link className="button button--primary" href="/order#events">
-              Event details
+            <Link className="button button--primary" href={visibleEvents.length ? "/order#events" : "/order#ordering"}>
+              {visibleEvents.length ? "Event details" : "Online ordering"}
             </Link>
           ) : null}
           {!visibleEvents.length ? (
