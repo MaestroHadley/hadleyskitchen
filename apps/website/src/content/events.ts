@@ -14,20 +14,20 @@ export const eventTimeZone = "America/Los_Angeles";
 // Use ISO timestamps with the Eugene UTC offset (-07:00 PDT or -08:00 PST).
 export const bakeryEvents: readonly BakeryEvent[] = [
   {
-    title: "Christmas Preorders: Cookie Pickup",
+    title: "Christmas Preorder Pickup",
     startsAt: "2026-12-20T17:00:00-08:00",
     endsAt: "2026-12-20T19:00:00-08:00",
     location: "527 N Garden Way, Eugene, OR 97401",
-    description: "Preorder pickup only. Holiday Cookie Boxes ($18) and salted brown butter chocolate chip cookies by the dozen ($23). Check the shop for availability.",
+    description: "Preorder pickup only. Visit Simply Bread to see what’s available and place your order.",
     preorderPickup: true,
     preorderUrl: "https://app.simply-bread.co/hadleyskitchen/",
   },
   {
-    title: "Christmas Preorders: Final Pickup of 2026",
+    title: "Christmas Preorder Pickup: Final Pickup of 2026",
     startsAt: "2026-12-22T17:00:00-08:00",
     endsAt: "2026-12-22T19:00:00-08:00",
     location: "527 N Garden Way, Eugene, OR 97401",
-    description: "Preorder pickup only. Rustic sourdough ($8), roasted garlic and jalapeño cheddar sourdough ($13 each), cranberry, jalapeño and aged white cheddar holiday wreaths ($14), plain focaccia ($8), Holiday Cookie Boxes ($18), and salted brown butter chocolate chip cookies by the dozen ($23). Check the shop for availability.",
+    description: "Preorder pickup only. Visit Simply Bread to see what’s available and place your order.",
     preorderPickup: true,
     preorderUrl: "https://app.simply-bread.co/hadleyskitchen/",
   },
